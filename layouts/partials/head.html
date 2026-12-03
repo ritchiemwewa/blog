@@ -29,7 +29,7 @@
     let theme = savedTheme === 'light' || (savedTheme !== 'dark' && !system.matches) ? 'light' : 'dark';
     const update = () => {
       document.documentElement.dataset.theme = theme;
-      document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f6f5f1' : '#161618';
+      document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f6f5f1' : '#0c0c0e';
       const button = document.querySelector('.theme-toggle');
       const label = theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme';
       if (button) { button.ariaLabel = label; button.title = label; }

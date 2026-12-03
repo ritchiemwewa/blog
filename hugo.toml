@@ -73,3 +73,6 @@ title = "Ritchie Mwewa"
     params = { icon = "grid-fill" }
     url = "/categories"
     weight = 7
+
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
