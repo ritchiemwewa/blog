@@ -11,7 +11,7 @@ I've made the decision to start using **ritchiemwewa** for my online accounts/ha
 > [!Info] PS
 > I have nothing against leet haxor names. I've had rly0nheart since 2019. For all intents and purposes, *I'm something of a leet haxor myself.*
 
-![leet haxor](https://imagepaste.org/i/w28vg923.jpg)
+![leet haxor](/posts/its-pronounced-lionheart-btw.jpg)
 
 It feels like I'm letting go of something very important to me, and that feeling sucks, but this is mostly about consistency, and professionalism. My new site now lives at [mwewa.org](https://mwewa.org), and I want one name everywhere I show up online. rly0nheart.com was consistent with the handle @rly0nheart, but as I've mentioned already, it started to seem less professional.
 

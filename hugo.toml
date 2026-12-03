@@ -17,13 +17,13 @@ title = "Ritchie Mwewa"
     icon = "mail"
     url = "mailto:ritchie@mwewa.org"
   [[params.social]]
+    name = "GitLab"
+    icon = "gitlab"
+    url = "https://gitlab.com/ritchiemwewa"
+  [[params.social]]
     name = "GitHub"
     icon = "github"
     url = "https://github.com/ritchiemwewa"
-  [[params.social]]
-    name = "Codeberg"
-    icon = "codeberg"
-    url = "https://codeberg.org/ritchiemwewa"
   [[params.social]]
     name = "LinkedIn"
     icon = "linkedin"
