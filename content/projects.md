@@ -3,9 +3,9 @@ title: Projects
 layout: default
 ---
 
-* [**bugpipe**](https://bugpipe.readthedocs.io) — *Unofficial Python client for Buganizer; the Google Issue Tracking system.*
+* [**pyganizer**](https://pyganizer.mwewa.org) — *Unofficial Python client for the Google Issue Tracking system (Buganizer)*
 
-* [**knewkarma**](https://knewkarma.readthedocs.io) — *A zero-auth toolkit for Reddit data analysis.*
+* [**knewkarma**](https://knewkarma.mwewa.org) — *A zero-auth toolkit for Reddit data analysis.*
 
 * [**pyahmia**](https://pypi.org/project/pyahmia) — *Search hidden services on the Tor network* 
 
