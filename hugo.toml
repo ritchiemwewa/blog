@@ -10,6 +10,11 @@ theme = "hugo-theme-monochrome"
     path = "github.com/KKKZOZ/hugo-admonitions"
 
 [params]
+  footer = '''
+Copyright © 2026 <a href="/">Ritchie Mwewa</a>.
+This work is licensed under the
+<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> license.
+'''
   color_scheme = "dark"
   enable_site_search = true
   description = "Ritchie Mwewa"
