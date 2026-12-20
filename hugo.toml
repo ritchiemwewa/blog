@@ -59,6 +59,10 @@ copyright = 'Copyright © 2026 Ritchie Mwewa (CC BY-SA 4.0)'
     title = 'Bluesky'
     url = 'https://bsky.app/profile/mwewa.org'
   [[params.social]]
+    name = 'gravatar'
+    title = 'Gravatar'
+    url = 'https://gravatar.com/ritchiemwewa'
+  [[params.social]]
     name = 'rss'
     title = 'RSS'
     url = '/index.xml'
