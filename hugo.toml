@@ -5,6 +5,9 @@ theme = 'hugo-theme-icy'
 mainSections = ['posts']
 copyright = 'Copyright © 2026 Ritchie Mwewa (CC BY-SA 4.0)'
 
+[taxonomies]
+  tag = 'tags'
+
 [markup.goldmark.parser]
   wrapStandAloneImageWithinParagraph = false
   [markup.goldmark.parser.attribute]
