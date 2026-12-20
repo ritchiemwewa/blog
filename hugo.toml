@@ -68,7 +68,7 @@ copyright = 'Copyright © 2026 Ritchie Mwewa (CC BY-SA 4.0)'
     url = '/index.xml'
 
   [params.brand]
-    iconSVG = 'favicon.svg'
+    iconSVG = 'favicon.png'
 
   [params.article.copyright]
     license = 'CC BY-SA 4.0'
