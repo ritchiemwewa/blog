@@ -1,5 +1,6 @@
 ---
-author: Ritchie
+author:
+  name: Ritchie
 date: 2026-10-18T10:00:00+02:00
 title: It's pronounced "lionheart" btw
 ---

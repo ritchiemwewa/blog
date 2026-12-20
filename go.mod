@@ -2,4 +2,4 @@ module github.com/rly0nheart/rly0nheart.com
 
 go 1.25.6
 
-require github.com/KKKZOZ/hugo-admonitions v0.11.4 // indirect
+require github.com/KKKZOZ/hugo-admonitions v0.13.0 // indirect

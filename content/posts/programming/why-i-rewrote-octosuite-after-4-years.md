@@ -1,5 +1,6 @@
 ---
-author: Ritchie
+author:
+  name: Ritchie
 date: 2026-01-22T10:23:00+02:00
 lastMod: 2026-01-23T01:10:00+02:00
 title: Why I Rewrote Octosuite After 4 Years

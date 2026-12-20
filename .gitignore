@@ -1,7 +1,8 @@
 # Hugo build artifacts
 public/
-resources/
+/resources/
 .hugo_build.lock
+/assets/jsconfig.json
 
 # OS files
 .DS_Store

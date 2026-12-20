@@ -1,78 +1,45 @@
 baseURL = 'https://www.mwewa.org/'
-languageCode = 'en-GB'
+locale = 'en-GB'
 title = "Ritchie Mwewa"
+theme = "hugo-theme-monochrome"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 [[module.imports]]
     path = "github.com/KKKZOZ/hugo-admonitions"
 
 [params]
-  brandIconFile = "logo.png"
-  subtitle = "Bipedal Software Engineer from the Milky Way"
-  dateFmt = "2 January 2006"
-  author = "Ritchie Mwewa"
+  enable_site_search = true
   description = "Ritchie Mwewa"
 
-  [[params.social]]
-    name = "Email"
-    icon = "mail"
-    url = "mailto:ritchie@mwewa.org"
-  [[params.social]]
-    name = "GitLab"
-    icon = "gitlab"
-    url = "https://gitlab.com/ritchiemwewa"
-  [[params.social]]
-    name = "GitHub"
-    icon = "github"
-    url = "https://github.com/ritchiemwewa"
-  [[params.social]]
-    name = "LinkedIn"
-    icon = "linkedin"
-    url = "https://linkedin.com/in/ritchiemwewa"
-  [[params.social]]
-    name = "Bluesky"
-    icon = "bluesky"
-    url = "https://bsky.app/profile/mwewa.org"
-  [[params.social]]
-    name = "Gravatar"
-    icon = "gravatar"
-    url = "https://gravatar.com/ritchiemwewa"
+  [params.author]
+    name = "Ritchie Mwewa"
 
 [menu]
-  [[menu.main]]
+  [[menu.navbar]]
     name = "Home"
-    params = { icon = "house-fill" }
     url = "/"
     weight = 1
-  [[menu.main]]
-    name = "About"
-    params = { icon = "person-fill" }
-    url = "/about"
-    weight = 2
-  [[menu.main]]
+  [[menu.navbar]]
     name = "Posts"
-    params = { icon = "file-earmark-text-fill" }
     url = "/posts"
     weight = 3
-  [[menu.main]]
+  [[menu.navbar]]
     name = "RSS"
-    params = { icon = "rss-fill" }
     url = "/index.xml"
     weight = 8
-  [[menu.main]]
-    name = "Projects"
-    params = { icon = "folder-fill" }
-    url = "/projects"
-    weight = 5
-  [[menu.main]]
+  [[menu.navbar]]
     name = "Tags"
-    params = { icon = "tag-fill" }
     url = "/tags"
     weight = 6
-  [[menu.main]]
+  [[menu.navbar]]
     name = "Categories"
-    params = { icon = "grid-fill" }
     url = "/categories"
     weight = 7
 
 [markup.goldmark.parser]
   wrapStandAloneImageWithinParagraph = false
+
+[markup.highlight]
+  noClasses = true

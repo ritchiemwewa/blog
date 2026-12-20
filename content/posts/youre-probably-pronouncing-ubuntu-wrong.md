@@ -1,5 +1,6 @@
 ---
-author: Ritchie
+author:
+  name: Ritchie
 date: 2026-02-16T10:00:00+02:00
 title: You're Probably Pronouncing "Ubuntu" Wrong
 tags:
