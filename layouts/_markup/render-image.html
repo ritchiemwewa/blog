@@ -1,9 +1,0 @@
-{{- /* A standalone image becomes a figure; its Markdown title becomes the caption. */ -}}
-{{- if .IsBlock -}}
-  <figure>
-    <img src="{{ .Destination | safeURL }}"{{ with .PlainText }} alt="{{ . }}"{{ end }}>
-    {{- with .Title }}<figcaption>{{ . }}</figcaption>{{ end -}}
-  </figure>
-{{- else -}}
-  <img src="{{ .Destination | safeURL }}"{{ with .PlainText }} alt="{{ . }}"{{ end }}{{ with .Title }} title="{{ . }}"{{ end }}>
-{{- end -}}

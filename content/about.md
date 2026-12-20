@@ -1,5 +1,9 @@
 ---
 title: About
+toc: false
+hideMeta: true
+comments: false
+schemaType: AboutPage
 ---
 
 I'm a Software Engineer from [**Zambia**](https://en.wikipedia.org/wiki/Zambia), with 5 years of experience making and trying to break software. Most of my work involves building and data tools. I also enjoy working on random open-source side projects that sound interesting.
