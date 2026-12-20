@@ -31,7 +31,7 @@ copyright = 'Copyright © 2026 Ritchie Mwewa (CC BY-SA 4.0)'
   weight = 40
 
 [params]
-  description = 'Ritchie Mwewa'
+  description = 'Welcome to my blog thing where I post stuff'
 
   [params.author]
     name = 'Ritchie Mwewa'
