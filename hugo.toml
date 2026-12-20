@@ -10,6 +10,7 @@ theme = "hugo-theme-monochrome"
     path = "github.com/KKKZOZ/hugo-admonitions"
 
 [params]
+  color_scheme = "dark"
   enable_site_search = true
   description = "Ritchie Mwewa"
 
