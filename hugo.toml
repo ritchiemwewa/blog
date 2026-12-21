@@ -42,7 +42,7 @@ copyright = 'Copyright © 2026 Ritchie Mwewa (CC BY-SA 4.0)'
   [[params.social]]
     name = 'mail'
     title = 'Email'
-    url = 'mailto:hi@ritchiemwewa.com'
+    url = 'mailto:contact@ritchiemwewa.com'
   [[params.social]]
     name = 'gitlab'
     title = 'GitLab'
