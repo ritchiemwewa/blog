@@ -2,6 +2,7 @@
 author:
   name: Ritchie
 date: 2026-10-18T10:00:00+02:00
+lastMod: 2026-12-21T01:09:00+02:00
 title: It's pronounced "lionheart" btw
 ---
 
@@ -21,3 +22,6 @@ So, I'll be moving my accounts over to **ritchiemwewa** as I go.
 [rly0nheart.com](https://rly0nheart.com) will keep redirecting to [mwewa.org](https://mwewa.org) until the domain expires sometime next year. Please treat mwewa.org as the source of truth and update any links or bookmarks you may have.
 
 Here's to new beginnings! And to never spelling out "lionheart" again?
+
+> [!Info] UPDATE: 21 Dec 2026
+> rly0nheart.com expires December 2026, and mwewa.org will now function as a redirect to [ritchiemwewa.com](https://ritchiemwewa.com)

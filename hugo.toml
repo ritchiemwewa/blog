@@ -1,4 +1,4 @@
-baseURL = 'https://www.mwewa.org/'
+baseURL = 'https://www.ritchiemwewa.com/'
 locale = 'en-GB'
 title = "Ritchie's Blog"
 theme = 'hugo-theme-icy'
@@ -42,7 +42,7 @@ copyright = 'Copyright © 2026 Ritchie Mwewa (CC BY-SA 4.0)'
   [[params.social]]
     name = 'mail'
     title = 'Email'
-    url = 'mailto:ritchie@mwewa.org'
+    url = 'mailto:hi@ritchiemwewa.com'
   [[params.social]]
     name = 'gitlab'
     title = 'GitLab'
@@ -58,7 +58,7 @@ copyright = 'Copyright © 2026 Ritchie Mwewa (CC BY-SA 4.0)'
   [[params.social]]
     name = 'bluesky'
     title = 'Bluesky'
-    url = 'https://bsky.app/profile/mwewa.org'
+    url = 'https://bsky.app/profile/ritchiemwewa.com'
   [[params.social]]
     name = 'gravatar'
     title = 'Gravatar'
